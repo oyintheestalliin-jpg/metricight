@@ -1,0 +1,9 @@
+# Local-only files that must never be uploaded to Vercel
+.env
+.env.*
+!.env.example
+.data
+.vercel
+.git
+node_modules
+*.tsbuildinfo
