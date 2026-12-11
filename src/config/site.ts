@@ -20,16 +20,16 @@ export const siteConfig = {
   brand: {
     name: "Metricight",
     shortMark: "M",
-    tagline: "Data analysis made accessible.",
+    tagline: "Understand your data. Make more informed decisions.",
     description:
-      "Upload CSV or XLSX spreadsheets to check your data, run calculations, create charts and export your findings, with AI-powered insights based on your data when you want help understanding the results.",
+      "Metricight helps students, researchers, professionals and businesses explore spreadsheet data, run calculations, create charts and understand results with optional AI-powered explanations.",
     email: "team@metricight.local",
   },
   metadata: {
     titleTemplate: "%s — Metricight",
-    defaultTitle: "Metricight — Data analysis made accessible",
+    defaultTitle: "Metricight — Understand your data with confidence",
     defaultDescription:
-      "Upload your spreadsheets, explore your numbers, create charts and get AI-powered insights — all in one place.",
+      "From a class project to a business report, explore your spreadsheets, find patterns and understand what your numbers are telling you.",
   },
   navigation: {
     items: [
@@ -77,10 +77,10 @@ export const siteConfig = {
     },
   },
   hero: {
-    eyebrow: "DATA ANALYSIS MADE ACCESSIBLE",
-    title: "Make sense of your data.",
+    eyebrow: "DATA ANALYSIS FOR EVERYDAY WORK",
+    title: "Make better sense of your data.",
     description:
-      "Upload your spreadsheets, explore your numbers, create charts and get AI-powered insights — all in one place.",
+      "Whether you are studying, researching, managing a business or working with a spreadsheet, Metricight helps you check your data, explore patterns, create charts and understand your results — with AI support when you need it.",
     primaryCta: {
       label: "Start analysing",
       href: "/app",
@@ -91,85 +91,85 @@ export const siteConfig = {
     },
   },
   workflowStrip: {
-    label: "FROM UPLOAD TO INSIGHT",
+    label: "A CLEARER WAY TO WORK WITH DATA",
     stages: [
-      { code: "01", title: "Upload your data", detail: "CSV and multi-sheet XLSX, checked on upload" },
-      { code: "02", title: "Check your data", detail: "Column types, missing values and duplicates" },
-      { code: "03", title: "Edit or prepare your data", detail: "Changes apply to a working copy of your data" },
-      { code: "04", title: "Accurate calculations", detail: "Summaries, groups and charts" },
-      { code: "05", title: "AI-powered insights", detail: "Answers based on your data" },
+      { code: "01", title: "Bring in your file", detail: "Upload a CSV or Excel workbook" },
+      { code: "02", title: "Check the details", detail: "Find missing values, duplicates and data issues" },
+      { code: "03", title: "Prepare your data", detail: "Make changes without altering your original file" },
+      { code: "04", title: "Explore the numbers", detail: "Calculate summaries, compare groups and create charts" },
+      { code: "05", title: "Understand the results", detail: "Ask questions and get AI explanations grounded in calculations" },
     ],
   },
   problem: {
     eyebrow: "01 / WHY METRICIGHT",
-    title: "Get more from your spreadsheets.",
+    title: "Turn spreadsheets into clearer answers.",
     description:
-      "Your spreadsheet contains useful information. Metricight helps you explore it, understand the patterns and find the answers that matter.",
+      "Spreadsheets can hold useful answers, but finding them is not always straightforward. Metricight brings data checks, calculations, charts and optional AI explanations into one accessible workspace.",
     points: [
       {
-        title: "Start exploring straight away",
+        title: "Get started without the setup",
         description:
-          "Drop in a CSV or XLSX file and start right away. Data checks, statistics and charts run in your browser session, so there is nothing to set up.",
+          "Upload a CSV or Excel file and start exploring. Your everyday data checks, calculations and charts run in your browser, without installing specialist software or writing code.",
       },
       {
-        title: "Your original data stays safe",
+        title: "Make changes with confidence",
         description:
-          "Every filter, rename, exclusion or missing-value rule applies to a working copy of your data, so you always know what changed and can reset at any time.",
+          "Filter rows, rename columns or handle missing values on a working copy. Your original upload stays untouched, and you can reset your changes whenever you need to.",
       },
       {
-        title: "AI-powered insights based on your data",
+        title: "Get help understanding your results",
         description:
-          "Ask questions in plain language. The calculations are done first, and the AI then explains the results. Daily limits per visitor and across the site keep requests fair.",
+          "Ask questions about your dataset in everyday language. Metricight calculates the results first, then AI helps explain what they mean. Fair-use limits apply to AI requests.",
       },
     ],
   },
   features: {
     eyebrow: "02 / WHAT YOU CAN DO",
-    title: "Everything you need to explore your data.",
+    title: "From first check to final chart, in one place.",
     description:
-      "Check and prepare your data, run calculations, create visualisations and use AI to understand your findings.",
+      "Work through your spreadsheet at your own pace: check for issues, prepare the data, compare figures, create visualisations and get help interpreting the results.",
     items: [
       {
         tag: "UPLOAD YOUR DATA",
-        title: "Upload CSV and Excel files with confidence",
+        title: "Bring your CSV and Excel files together",
         description:
-          "Choose a worksheet, check or change the detected header row, preview the column types, and catch duplicate headers, blank rows or encoding problems before you start.",
+          "Upload a CSV or multi-sheet Excel workbook. Preview the data, choose the worksheet and header row, and review file issues before you begin.",
         href: "/app",
       },
       {
         tag: "CHECK YOUR DATA",
-        title: "See what is in your data and tidy it up",
+        title: "Spot issues and prepare your data",
         description:
-          "Review missing values, duplicate rows, the number of unique values and type mismatches. Rename, exclude, convert, filter or handle missing values, and reset with one click.",
+          "See missing values, duplicate rows and inconsistent column types. Filter records, rename or exclude columns, handle missing values and reset your working changes when needed.",
         href: "/app/data-quality",
       },
       {
         tag: "EXPLORE & CHART",
-        title: "Summaries, groupings and charts",
+        title: "Find patterns with summaries and charts",
         description:
-          "Calculate totals, averages, medians, ranges and standard deviation. Create histograms, category breakdowns, trends over time, grouped comparisons and correlation tables.",
+          "Calculate totals, averages, medians and ranges. Explore distributions, compare categories, follow trends over time and see how numeric values relate.",
         href: "/app/explore",
       },
       {
         tag: "EXPORT & CHECK",
-        title: "See the records behind your results",
+        title: "Check and export your findings",
         description:
-          "Look at the exact rows behind every chart, revisit your recent steps in the current browser session, and export filtered data or calculated tables as CSV.",
+          "Inspect the records behind your charts, review your recent work in the current browser session and export filtered data or calculated tables as CSV.",
         href: "/app/exports",
       },
     ],
   },
   showcase: {
     eyebrow: "03 / WORKSPACE PREVIEW",
-    title: "Your data analysis workspace.",
+    title: "A workspace that takes you from data to understanding.",
     description:
-      "Bring your spreadsheet into one place and move from exploring the data to understanding the results. Your files stay in your current browser session unless you choose to send columns to the AI.",
+      "See how Metricight brings file checks, data preparation, calculations and visualisations together. Your spreadsheet stays in your browser for regular analysis; you choose whether to share selected columns for an AI-assisted explanation.",
   },
   technical: {
     eyebrow: "04 / CALCULATIONS AND AI",
-    title: "Reliable calculations. Smarter AI insights.",
+    title: "Clear calculations, with AI to help explain them.",
     description:
-      "Use the analysis tools to work with your data, then ask questions in plain language to make the results easier to understand. The calculations are done first, so AI explanations are based on the real results from your data.",
+      "Metricight separates calculated results from AI-generated explanations. Explore the figures yourself, or ask a question in plain language and let AI help you interpret the results already calculated from your data.",
     highlights: [
       "Spreadsheets are read as plain data in your browser. Macros and formulas are never run.",
       "AI requests only include the columns you choose, and daily limits apply per visitor and across the site.",
@@ -190,8 +190,8 @@ const response = await aiProvider.interpret({
 });`,
   },
   bento: {
-    eyebrow: "05 / DESIGNED FOR CLARITY",
-    title: "Your data, handled with care.",
+    eyebrow: "05 / BUILT AROUND YOUR DATA",
+    title: "More clarity at every step.",
     items: [
       {
         span: "lg:col-span-7",
@@ -225,31 +225,31 @@ const response = await aiProvider.interpret({
   },
   useCases: {
     eyebrow: "06 / WHO IT IS FOR",
-    title: "Useful for the data you work with.",
+    title: "For the data you work with every day.",
     items: [
       {
         domain: "Students & researchers",
-        title: "Make sense of survey and research data",
+        title: "Explore survey and research findings",
         description:
-          "Open survey responses or results, check for missing answers and duplicates, compare groups, see how values are spread out and test how numeric columns relate.",
+          "Review survey responses, check for missing answers and duplicates, compare groups, explore distributions and examine relationships between numeric values.",
       },
       {
-        domain: "Professionals & everyday users",
-        title: "Understand a spreadsheet without advanced skills",
+        domain: "Individuals & professionals",
+        title: "Get answers from spreadsheets without writing code",
         description:
-          "Load a CSV or Excel file, see what each column contains, compare figures and spot patterns, then export a cleaned CSV, without formulas or code.",
+          "Open a CSV or Excel file, understand what each column contains, compare figures and spot patterns. Prepare and export your data without writing formulas or code.",
       },
       {
-        domain: "Business owners & organisations",
-        title: "Understand sales, costs and performance",
+        domain: "Businesses & organisations",
+        title: "Make day-to-day business data easier to understand",
         description:
-          "Compare revenue by month, group figures by region or department, find duplicate invoice rows and gaps in your records, and ask the AI workspace follow-up questions in plain language.",
+          "Review sales, costs, operations or performance reports. Compare results by month, region or department, spot gaps in records and ask follow-up questions in plain language.",
       },
     ],
   },
   faqs: {
-    eyebrow: "07 / QUESTIONS",
-    title: "Clear answers to common questions.",
+    eyebrow: "07 / GOOD TO KNOW",
+    title: "A few things you may want to know.",
     items: [
       {
         question: "Can I try Metricight before uploading my own file?",
@@ -279,10 +279,10 @@ const response = await aiProvider.interpret({
     ],
   },
   cta: {
-    eyebrow: "START ANALYSING NOW",
-    title: "Ready to understand your data?",
+    eyebrow: "YOUR NEXT STEP STARTS HERE",
+    title: "Ready to see what your data can tell you?",
     description:
-      "Bring your spreadsheet into Metricight and start exploring.",
+      "Bring a spreadsheet into Metricight, explore the numbers and find a clearer way forward.",
     primaryCta: {
       label: "Open the workspace",
       href: "/app",
