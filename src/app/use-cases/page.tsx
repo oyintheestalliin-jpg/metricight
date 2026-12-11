@@ -9,37 +9,37 @@ import { CTA } from "@/components/sections/CTA";
 export const metadata: Metadata = {
   title: "Use Cases",
   description:
-    "How operations, finance, product, and research teams use Metricight for browser-first analysis and open AI exploration.",
+    "How students, researchers, professionals, business owners and organisations can use Metricight to explore spreadsheet data.",
 };
 
 const CASES = [
   {
-    team: "01 / OPERATIONS & LOGISTICS",
-    title: "Spot fulfilment bottlenecks and carrier variance",
+    team: "01 / STUDENTS & RESEARCHERS",
+    title: "Make sense of survey and research data",
     workflow:
-      "Import multi-sheet dispatch workbooks, select the active logistics sheet, group transit days by region and carrier, and inspect outlier deliveries.",
-    toolsUsed: ["Worksheet selector", "Group & Aggregate", "Comparison bar chart", "CSV export"],
+      "Open survey responses or results, check for missing answers and duplicates, compare groups, see how values are spread out and test how numeric columns relate.",
+    toolsUsed: ["Missing-value check", "Category breakdown", "Histogram", "Correlation table"],
   },
   {
-    team: "02 / FINANCE & REVOPS",
-    title: "Audit reconciliations without uploading ledgers",
+    team: "02 / EVERYDAY SPREADSHEET USERS",
+    title: "Understand a spreadsheet without advanced skills",
     workflow:
-      "Run duplicate row detection on invoice CSV exports, check missing tax or currency fields, verify sums and medians, and keep raw financial rows strictly in your browser.",
-    toolsUsed: ["Duplicate detector", "Missing-value profiler", "Descriptive stats", "Derived filters"],
+      "Load a CSV or Excel file, see what each column contains, filter the rows you care about and build a chart, without writing formulas or code.",
+    toolsUsed: ["Worksheet selector", "Row filters", "Charts", "CSV export"],
   },
   {
-    team: "03 / PRODUCT & GROWTH",
-    title: "Measure cohort trends and category distribution",
+    team: "03 / PROFESSIONALS & BUSINESS OWNERS",
+    title: "Review reports, sales and costs",
     workflow:
-      "Cast signup timestamps, plot weekly or monthly active totals, inspect plan-tier proportions, and check linear correlations between usage metrics.",
-    toolsUsed: ["Type casting", "Time-series trend", "Category breakdown", "Correlation matrix"],
+      "Check an invoice or sales export for duplicate rows and missing fields, compare revenue by month or region, and export a cleaned CSV for your next report.",
+    toolsUsed: ["Duplicate check", "Missing-value check", "Summary statistics", "Trend over time"],
   },
   {
-    team: "04 / AI WORKSPACE",
-    title: "Ask follow-up questions grounded in real calculations",
+    team: "04 / COMPANIES & ORGANISATIONS",
+    title: "Explore operational and business data across a team",
     workflow:
-      "Choose the columns to share, ask plain-language comparison questions, and inspect the exact deterministic tool tables supporting every AI summary.",
-    toolsUsed: ["Minimised column selection", "Tool-grounded Gemini queries", "Evidence inspector"],
+      "Import a multi-sheet export, group delivery times or costs by region or department, spot gaps in your records, and ask the AI workspace follow-up questions in plain language.",
+    toolsUsed: ["Worksheet selector", "Grouped comparisons", "Comparison chart", "AI workspace"],
   },
 ];
 
@@ -50,11 +50,11 @@ export default function UseCasesPage() {
         <Container>
           <Badge variant="accent">USE CASES</Badge>
           <h1 className="mt-5 max-w-3xl text-4xl font-semibold leading-[1.1] tracking-tight text-[var(--foreground)] sm:text-5xl sm:leading-[1.08]">
-            Practical analysis for real-world structured files.
+            Useful for the data you work with.
           </h1>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-[var(--muted-foreground)] sm:text-lg">
-            Whether you are reviewing a quick export locally or going deeper with the open AI
-            workspace, Metricight keeps calculations verifiable.
+            Whether you are studying, researching, managing a business or reviewing reports at work,
+            Metricight helps you make sense of spreadsheet data.
           </p>
 
           <div className="mt-12 grid gap-6 md:grid-cols-2">

@@ -20,16 +20,16 @@ export const siteConfig = {
   brand: {
     name: "Metricight",
     shortMark: "M",
-    tagline: "Deterministic data analysis in your browser.",
+    tagline: "Data analysis made accessible.",
     description:
-      "Upload CSV or XLSX datasets directly in your browser to inspect quality, compute verified statistics, build charts, and export findings—with open, tool-grounded AI analysis when deeper synthesis is needed.",
+      "Upload CSV or XLSX spreadsheets to check your data, run calculations, create charts and export your findings, with AI-powered insights based on your data when you want help understanding the results.",
     email: "team@metricight.local",
   },
   metadata: {
     titleTemplate: "%s — Metricight",
-    defaultTitle: "Metricight — Practical, Deterministic Data Analysis",
+    defaultTitle: "Metricight — Data analysis made accessible",
     defaultDescription:
-      "Inspect structured CSV and XLSX datasets in the browser. Compute descriptive statistics, distributions, correlations, and visualisations—plus AI analysis grounded in real calculations.",
+      "Upload your spreadsheets, explore your numbers, create charts and get AI-powered insights — all in one place.",
   },
   navigation: {
     items: [
@@ -40,17 +40,17 @@ export const siteConfig = {
           {
             label: "Platform Overview",
             href: "/platform",
-            description: "Intake, quality checks, statistical computation, and exports.",
+            description: "Upload, check, analyse and export your data.",
           },
           {
             label: "How It Works",
             href: "/how-it-works",
-            description: "Browser-side computation and reversible working views.",
+            description: "See each step, from upload to insight.",
           },
           {
             label: "AI Analysis",
             href: "/ai-analysis",
-            description: "Tool-grounded natural-language exploration over your dataset.",
+            description: "Ask questions about your data in plain language.",
           },
         ],
       },
@@ -77,10 +77,10 @@ export const siteConfig = {
     },
   },
   hero: {
-    eyebrow: "BROWSER-FIRST DATA ANALYSIS",
-    title: "Understand your datasets before a single row leaves your browser.",
+    eyebrow: "DATA ANALYSIS MADE ACCESSIBLE",
+    title: "Make sense of your data.",
     description:
-      "Metricight turns raw CSV and XLSX files into structured profiles, descriptive statistics, grouped aggregations, and interactive charts—then grounds AI answers in the same deterministic calculations.",
+      "Upload your spreadsheets, explore your numbers, create charts and get AI-powered insights — all in one place.",
     primaryCta: {
       label: "Start analysing",
       href: "/app",
@@ -91,89 +91,89 @@ export const siteConfig = {
     },
   },
   workflowStrip: {
-    label: "END-TO-END ANALYTICAL PIPELINE",
+    label: "FROM UPLOAD TO INSIGHT",
     stages: [
-      { code: "01", title: "Untrusted Intake", detail: "CSV & multi-sheet XLSX validation" },
-      { code: "02", title: "Quality Profiling", detail: "Type inference, nulls & duplicates" },
-      { code: "03", title: "Reversible Prep", detail: "Derived working view, non-destructive" },
-      { code: "04", title: "Deterministic Math", detail: "Exact summaries, groups & charts" },
-      { code: "05", title: "Grounded AI", detail: "Tool-verified, evidence-backed queries" },
+      { code: "01", title: "Upload your data", detail: "CSV and multi-sheet XLSX, checked on upload" },
+      { code: "02", title: "Check your data", detail: "Column types, missing values and duplicates" },
+      { code: "03", title: "Edit or prepare your data", detail: "Changes apply to a working copy of your data" },
+      { code: "04", title: "Accurate calculations", detail: "Summaries, groups and charts" },
+      { code: "05", title: "AI-powered insights", detail: "Answers based on your data" },
     ],
   },
   problem: {
-    eyebrow: "01 / THE PROBLEM",
-    title: "Most analysis tools hide how the numbers were calculated.",
+    eyebrow: "01 / WHY METRICIGHT",
+    title: "Get more from your spreadsheets.",
     description:
-      "Quick operational spreadsheets shouldn't require provisioning a BI warehouse or uploading full tables to a third-party server just to check distributions, outliers, or grouped totals.",
+      "Your spreadsheet contains useful information. Metricight helps you explore it, understand the patterns and find the answers that matter.",
     points: [
       {
-        title: "Immediate basic analysis",
+        title: "Start exploring straight away",
         description:
-          "Drop a CSV or XLSX file and start exploring immediately. Standard profiling, statistics, and charting run locally in your browser session.",
+          "Drop in a CSV or XLSX file and start right away. Data checks, statistics and charts run in your browser session, so there is nothing to set up.",
       },
       {
-        title: "Original data stays untouched",
+        title: "Your original data stays safe",
         description:
-          "Every filter, rename, exclusion, or missing-value rule produces a reversible derived view so you always know what changed.",
+          "Every filter, rename, exclusion or missing-value rule applies to a working copy of your data, so you always know what changed and can reset at any time.",
       },
       {
-        title: "Open, tool-grounded AI",
+        title: "AI-powered insights based on your data",
         description:
-          "Natural-language exploration runs on typed calculation tools rather than free-form guesses. The model interprets exact computed evidence, and rate limits keep requests fair.",
+          "Ask questions in plain language. The calculations are done first, and the AI then explains the results. Daily limits per visitor and across the site keep requests fair.",
       },
     ],
   },
   features: {
-    eyebrow: "02 / CORE CAPABILITIES",
-    title: "Built for real spreadsheets, messy edge cases, and verifiable math.",
+    eyebrow: "02 / WHAT YOU CAN DO",
+    title: "Everything you need to explore your data.",
     description:
-      "Every module computes directly from your active dataset—never invented values or placeholder charts.",
+      "Check and prepare your data, run calculations, create visualisations and use AI to understand your findings.",
     items: [
       {
-        tag: "INTAKE & VALIDATION",
-        title: "Safe CSV & multi-sheet XLSX parsing",
+        tag: "UPLOAD YOUR DATA",
+        title: "Upload CSV and Excel files with confidence",
         description:
-          "Choose worksheets, inspect or override the detected header row, preview inferred column types, and catch duplicate headers, blank rows, or encoding issues before loading.",
+          "Choose a worksheet, check or change the detected header row, preview the column types, and catch duplicate headers, blank rows or encoding problems before you start.",
         href: "/app",
       },
       {
-        tag: "DATA QUALITY",
-        title: "Transparent profiling & reversible cleanup",
+        tag: "CHECK YOUR DATA",
+        title: "See what is in your data and tidy it up",
         description:
-          "Review missing-value percentages, duplicate rows, distinct cardinalities, and type mismatches. Rename, exclude, cast, filter, or handle missing values with one-click reset.",
+          "Review missing values, duplicate rows, the number of unique values and type mismatches. Rename, exclude, convert, filter or handle missing values, and reset with one click.",
         href: "/app/data-quality",
       },
       {
-        tag: "EXPLORATION & CHARTS",
-        title: "Descriptive stats, groupings & visualisations",
+        tag: "EXPLORE & CHART",
+        title: "Summaries, groupings and charts",
         description:
-          "Compute sum, mean, median, range, and standard deviation; build histograms, category breakdowns, time-series trends, grouped bar comparisons, and correlation matrices.",
+          "Calculate totals, averages, medians, ranges and standard deviation. Create histograms, category breakdowns, trends over time, grouped comparisons and correlation tables.",
         href: "/app/explore",
       },
       {
-        tag: "EXPORT & TRACEABILITY",
-        title: "Underlying record inspection & clean CSV exports",
+        tag: "EXPORT & CHECK",
+        title: "See the records behind your results",
         description:
-          "Inspect the exact grouped rows behind every chart, revisit recent analysis steps within your browser session, and export filtered datasets or computed tables safely.",
+          "Look at the exact rows behind every chart, revisit your recent steps in the current browser session, and export filtered data or calculated tables as CSV.",
         href: "/app/exports",
       },
     ],
   },
   showcase: {
     eyebrow: "03 / WORKSPACE PREVIEW",
-    title: "One cohesive workspace from raw upload to verified output.",
+    title: "Your data analysis workspace.",
     description:
-      "Switch smoothly between raw intake preview, quality checks, exploratory statistics, charts, and CSV exports—while keeping guest files strictly local to your browser session.",
+      "Bring your spreadsheet into one place and move from exploring the data to understanding the results. Your files stay in your current browser session unless you choose to send columns to the AI.",
   },
   technical: {
-    eyebrow: "04 / GROUNDED ARCHITECTURE",
-    title: "Deterministic engine first. Tool-grounded AI second.",
+    eyebrow: "04 / CALCULATIONS AND AI",
+    title: "Reliable calculations. Smarter AI insights.",
     description:
-      "Metricight separates deterministic math from language synthesis. Even in the open AI workspace, the model never invents totals or row counts—it calls typed calculation tools and pairs every insight with inspectable computed evidence.",
+      "Use the analysis tools to work with your data, then ask questions in plain language to make the results easier to understand. The calculations are done first, so AI explanations are based on the real results from your data.",
     highlights: [
-      "Browser-side parsing treats uploaded workbooks as untrusted data (no macro execution).",
-      "AI endpoints enforce per-visitor and shared daily limits, and only receive the columns you select.",
-      "If AI is unavailable or unconfigured, every basic analysis tool continues to run normally.",
+      "Spreadsheets are read as plain data in your browser. Macros and formulas are never run.",
+      "AI requests only include the columns you choose, and daily limits apply per visitor and across the site.",
+      "If AI is not available, everything else still works: upload, data checks, calculations, charts and exports.",
     ],
     codeLabel: "grounded-workflow.ts",
     codeSnippet: `// Metricight computes facts deterministically before Gemini interprets them
@@ -191,100 +191,100 @@ const response = await aiProvider.interpret({
   },
   bento: {
     eyebrow: "05 / DESIGNED FOR CLARITY",
-    title: "Every safeguard built into the workflow.",
+    title: "Your data, handled with care.",
     items: [
       {
         span: "lg:col-span-7",
-        tag: "DERIVED WORKING VIEWS",
-        title: "Non-destructive preparation",
+        tag: "WORKING COPY",
+        title: "Your original file stays untouched",
         description:
-          "Filters, type casts, excluded columns, and missing-value rules never mutate your original upload. Clear badges explain whenever an active rule alters a calculation.",
+          "Filters, type changes, excluded columns and missing-value rules apply to a working copy of your data, never your original upload. Clear notes explain whenever a rule changes a calculation.",
       },
       {
         span: "lg:col-span-5",
-        tag: "CORRELATION GUARDRAIL",
-        title: "Correlation without false causation",
+        tag: "CORRELATION",
+        title: "Correlation is not causation",
         description:
-          "Pairwise numeric correlation matrices display sample pair counts alongside an explicit reminder that statistical correlation does not establish causation.",
+          "Correlation tables show how many pairs each result is based on, with a reminder that two things moving together does not mean one causes the other.",
       },
       {
         span: "lg:col-span-5",
-        tag: "GROUNDED AI",
-        title: "Tool-verified answers",
+        tag: "AI-POWERED INSIGHTS",
+        title: "Answers based on your data",
         description:
-          "Ask questions from the AI workspace and see the computed evidence behind each answer. Per-visitor and shared daily limits keep requests fair.",
+          "Ask questions in the AI workspace and see the calculated results behind each answer. Daily limits per visitor and across the site keep requests fair.",
       },
       {
         span: "lg:col-span-7",
-        tag: "PRIVACY BY DEFAULT",
-        title: "Explicit server transfer boundaries",
+        tag: "HOW YOUR DATA IS HANDLED",
+        title: "What stays in your browser, and what does not",
         description:
-          "Public analysis stays in your browser memory and active session. Only AI requests you explicitly send include minimised column metadata and derived slices—with clear disclosure beforehand.",
+          "Regular analysis stays in your browser session. Only when you send an AI question do the columns you select, plus a limited number of rows, go to Metricight's server and the AI provider, and you are shown what will be sent first.",
       },
     ],
   },
   useCases: {
-    eyebrow: "06 / PRACTICAL USE CASES",
-    title: "Where Metricight fits daily analytical work.",
+    eyebrow: "06 / WHO IT IS FOR",
+    title: "Useful for the data you work with.",
     items: [
       {
-        domain: "Operations & Supply",
-        title: "Audit fulfilment logs and bottleneck delays",
+        domain: "Students & researchers",
+        title: "Make sense of survey and research data",
         description:
-          "Upload multi-sheet operational exports, exclude noisy columns, group cycle times by region or carrier, and surface missing tracking fields in seconds.",
+          "Open survey responses or results, check for missing answers and duplicates, compare groups, see how values are spread out and test how numeric columns relate.",
       },
       {
-        domain: "Finance & RevOps",
-        title: "Validate reconciliations before reporting",
+        domain: "Professionals & everyday users",
+        title: "Understand a spreadsheet without advanced skills",
         description:
-          "Detect duplicate invoice rows, inspect numeric distributions and ranges, compare monthly revenue cohorts, and export cleaned CSV slices without sending raw ledgers to external servers.",
+          "Load a CSV or Excel file, see what each column contains, compare figures and spot patterns, then export a cleaned CSV, without formulas or code.",
       },
       {
-        domain: "Product & Research",
-        title: "Explore survey exports and event cohorts",
+        domain: "Business owners & organisations",
+        title: "Understand sales, costs and performance",
         description:
-          "Check category frequencies, filter segments by date or numeric thresholds, test numeric correlations, and share findings with teammates in plain language.",
+          "Compare revenue by month, group figures by region or department, find duplicate invoice rows and gaps in your records, and ask the AI workspace follow-up questions in plain language.",
       },
     ],
   },
   faqs: {
-    eyebrow: "07 / QUESTIONS & ANSWERS",
-    title: "Clear answers about privacy, limits, and access.",
+    eyebrow: "07 / QUESTIONS",
+    title: "Clear answers to common questions.",
     items: [
       {
-        question: "Can I try Metricight without my own file?",
+        question: "Can I try Metricight before uploading my own file?",
         answer:
-          "Yes. The intake screen includes a bundled sample CSV, so you can move through profiling, statistics, charts, and exports before uploading anything.",
+          "Yes. Open the workspace and choose Load sample CSV. It is a small sample dataset, so you can try the data checks, calculations, charts and exports before uploading anything.",
       },
       {
-        question: "Does Metricight store my uploaded spreadsheets on its servers?",
+        question: "Is my spreadsheet data private?",
         answer:
-          "No, not for basic analysis. Parsing and calculations run in your browser against your active session, and refreshing or closing the tab clears the working state. For AI requests, only the minimised dataset context required for the question is sent server-side after explicit disclosure.",
+          "For regular analysis, your file is read and analysed in your browser and is not sent to or stored on Metricight's servers. Refreshing or closing the tab clears it. If you choose to use AI, the columns you select and a limited number of rows (up to 120) are sent to Metricight's server and the AI provider to answer your question. You are shown what will be sent first, and the Data & Privacy page has the full details.",
       },
       {
-        question: "What file formats and limits are supported?",
+        question: "Which file types can I upload?",
         answer:
-          "Metricight supports CSV and XLSX files up to 25 MB (and up to 250,000 rows or 250 columns). Multi-sheet XLSX workbooks let you choose a specific worksheet and adjust the header row before analysis begins.",
+          "Metricight supports CSV and XLSX files up to 25 MB, with up to 250,000 rows and 250 columns. Older .xls files are not supported. If an Excel workbook has several sheets, you can choose a sheet and adjust the header row before you start.",
       },
       {
-        question: "How do I use AI-powered analysis?",
+        question: "How does AI analysis work?",
         answer:
-          "Open the AI workspace, load a dataset in the basic workspace, choose which columns to share, and acknowledge the disclosure. Because AI requests use a shared server-side provider quota, each visitor and the site as a whole are rate-limited.",
+          "Load a dataset in the workspace, open the AI workspace, choose which columns to share and confirm the notice. Then ask questions in plain language. Metricight runs the calculations first, and the AI explains the results. AI requests use a shared quota, so there are daily limits for each visitor and for the site as a whole.",
       },
       {
-        question: "Can AI-powered analysis invent numbers or run without deterministic data?",
+        question: "How reliable are the results?",
         answer:
-          "No. AI queries are grounded in Metricight's deterministic calculation engine. The UI separates computed evidence (tables, metrics, and chart outputs) from model-generated interpretation so you can verify every claim.",
+          "Figures such as totals, averages and counts are calculated from your data and shown separately from the AI's written explanation. The explanation is generated by AI and can still contain mistakes, so check the calculated results and double-check anything important before you rely on it for a decision.",
       },
     ],
   },
   cta: {
     eyebrow: "START ANALYSING NOW",
-    title: "Open the workspace with your own file, then ask grounded AI questions.",
+    title: "Ready to understand your data?",
     description:
-      "Inspect your dataset in seconds, then move into grounded AI analysis.",
+      "Bring your spreadsheet into Metricight and start exploring.",
     primaryCta: {
-      label: "Open basic workspace",
+      label: "Open the workspace",
       href: "/app",
     },
     secondaryCta: {
@@ -321,6 +321,6 @@ const response = await aiProvider.interpret({
       },
     ],
     legalNote:
-      "Metricight processes basic analysis files locally in your browser. AI analysis uses only the columns you select and sends them to the configured AI provider.",
+      "Regular analysis happens in your browser. If you use AI, only the columns you select are sent to the AI provider to answer your question.",
   },
 } as const;

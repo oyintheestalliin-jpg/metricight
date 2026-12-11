@@ -51,7 +51,7 @@ export function Footer() {
         <div className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--border)] pt-6 text-xs text-[var(--muted-foreground)]">
           <span>© {new Date().getFullYear()} {siteConfig.brand.name}.</span>
           <span className="font-mono text-[11px]">
-            Browser-local analysis · Grounded AI
+            Analysis in your browser · AI-powered insights
           </span>
         </div>
       </Container>

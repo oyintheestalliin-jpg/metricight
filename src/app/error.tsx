@@ -36,10 +36,10 @@ export default function GlobalError({
             Unexpected error
           </div>
           <h1 className="mt-2 text-2xl font-semibold tracking-tight text-[var(--foreground)] sm:text-3xl">
-            Something went wrong while rendering this view.
+            Something went wrong while loading this page.
           </h1>
           <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-[var(--muted-foreground)]">
-            The rest of the app is still available. Retry this view, or return home and start again.
+            The rest of Metricight is still available. Try again, or go back to the home page.
           </p>
           {digest ? (
             <p className="mt-3 font-mono text-[11px] text-[var(--muted-foreground)]">

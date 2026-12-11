@@ -87,8 +87,8 @@ export default function ExplorePage() {
   if (!dataset || !workingView) {
     return (
       <WorkspaceShell
-        title="Explore & Descriptive Statistics"
-        description="Compute numeric summaries, category frequencies, distributions, correlations, and custom grouped aggregations."
+        title="Explore & Summary Statistics"
+        description="Calculate numeric summaries, category frequencies, distributions, correlations and grouped totals."
       >
         <WorkspaceEmptyState />
       </WorkspaceShell>
@@ -97,8 +97,8 @@ export default function ExplorePage() {
 
   return (
     <WorkspaceShell
-      title="Explore & Descriptive Statistics"
-      description="All metrics below are computed directly from your active working view."
+      title="Explore & Summary Statistics"
+      description="All figures below are calculated directly from your current working copy."
     >
       <div className="space-y-6">
         {/* Descriptive Statistics */}
@@ -112,8 +112,8 @@ export default function ExplorePage() {
 
           {numericStats.length === 0 ? (
             <div className="mt-4 rounded-lg border border-dashed border-[var(--border)] p-6 text-center text-xs text-[var(--muted-foreground)]">
-              No numeric columns found in the active working view. You can cast a column&apos;s type in{" "}
-              <span className="font-mono text-[var(--foreground)]">Dataset &amp; Prep</span>.
+              No numeric columns found in the current working copy. You can change a column&apos;s type in{" "}
+              <span className="font-mono text-[var(--foreground)]">Edit &amp; Prepare</span>.
             </div>
           ) : (
             <div className="mt-4 overflow-x-auto rounded-lg border border-[var(--border)]">
@@ -278,10 +278,10 @@ export default function ExplorePage() {
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
               <h2 className="text-sm font-semibold text-[var(--foreground)]">
-                Grouping &amp; Aggregation Builder
+                Group &amp; Summarise
               </h2>
               <p className="mt-0.5 text-xs text-[var(--muted-foreground)]">
-                Group by up to two categorical/date fields and aggregate a numeric measure.
+                Group by up to two category or date columns and summarise a number column.
               </p>
             </div>
           </div>

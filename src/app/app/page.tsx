@@ -69,8 +69,8 @@ export default function AppIntakePage() {
 
   return (
     <WorkspaceShell
-      title="Dataset Intake & Preview"
-      description="Upload a CSV or XLSX spreadsheet to inspect columns, select worksheets or headers, and launch deterministic analysis."
+      title="Upload & Preview"
+      description="Upload a CSV or XLSX spreadsheet to inspect columns, choose a worksheet or header row, and start your analysis."
     >
       <div className="space-y-6">
         {/* Upload Dropzone */}
@@ -259,7 +259,7 @@ export default function AppIntakePage() {
             {dataset.warnings.length > 0 ? (
               <div className="rounded-lg border border-amber-500/30 bg-amber-500/10 p-4 text-xs text-amber-200 space-y-1">
                 <div className="font-mono uppercase tracking-wider text-amber-300">
-                  INTAKE DIAGNOSTICS
+                  FILE CHECKS
                 </div>
                 {dataset.warnings.map((w) => (
                   <div key={w}>• {w}</div>
@@ -270,7 +270,7 @@ export default function AppIntakePage() {
             {/* Inferred Schema Pills */}
             <div>
               <h3 className="mb-2.5 font-mono text-[11px] uppercase tracking-wider text-[var(--muted-foreground)]">
-                DETECTED COLUMNS &amp; INFERRED TYPES
+                DETECTED COLUMNS &amp; TYPES
               </h3>
               <div className="flex flex-wrap gap-2">
                 {workingView.columns.map((col) => (
@@ -339,7 +339,7 @@ export default function AppIntakePage() {
             {/* Quick Navigation to Tools */}
             <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[var(--border)] pt-4">
               <span className="text-xs text-[var(--muted-foreground)]">
-                Jump directly into any deterministic analysis view:
+                Jump straight to any analysis view:
               </span>
               <div className="flex flex-wrap gap-2">
                 <ButtonLink href="/app/dataset" variant="outline" size="sm">

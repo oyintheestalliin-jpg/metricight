@@ -22,8 +22,8 @@ import { Container } from "@/components/ui/Container";
 import { useWorkspace } from "./WorkspaceProvider";
 
 const WORKSPACE_TABS = [
-  { href: "/app", label: "Intake & Preview", icon: FileSpreadsheet },
-  { href: "/app/dataset", label: "Dataset & Prep", icon: Table2 },
+  { href: "/app", label: "Upload & Preview", icon: FileSpreadsheet },
+  { href: "/app/dataset", label: "Edit & Prepare", icon: Table2 },
   { href: "/app/data-quality", label: "Data Quality", icon: ShieldCheck },
   { href: "/app/explore", label: "Explore & Stats", icon: SlidersHorizontal },
   { href: "/app/visualisations", label: "Visualisations", icon: BarChart3 },
@@ -52,7 +52,7 @@ export function WorkspaceShell({
               <span>BASIC ANALYSIS WORKSPACE</span>
               <span className="text-[var(--muted-foreground)]">·</span>
               <span className="text-[var(--muted-foreground)]">
-                BROWSER-LOCAL SESSION
+                CURRENT BROWSER SESSION
               </span>
             </div>
             <h1 className="mt-2 text-2xl font-semibold tracking-tight text-[var(--foreground)] sm:text-3xl">
@@ -138,7 +138,7 @@ export function WorkspaceShell({
                   <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-400" />
                   <div>
                     <span className="font-medium">
-                      Derived working view active (original data unchanged):
+                      Working copy active (your original data is unchanged):
                     </span>{" "}
                     <span className="text-amber-100/90">
                       {workingView.activeTransformDescriptions.join(" · ")}
@@ -170,12 +170,12 @@ export function WorkspaceEmptyState() {
         No dataset loaded in this session
       </h2>
       <p className="mx-auto mt-2 max-w-md text-sm text-[var(--muted-foreground)]">
-        Upload a CSV or XLSX file in the Intake view first. All basic profiling, statistics, and
-        charts run directly in your browser.
+        Upload a CSV or XLSX file in the Upload view first. All data checks, calculations and charts
+        run directly in your browser.
       </p>
       <div className="mt-6 flex justify-center gap-3">
         <ButtonLink href="/app" variant="primary" size="md">
-          Go to dataset intake
+          Go to upload
         </ButtonLink>
       </div>
     </Card>

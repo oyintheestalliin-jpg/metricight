@@ -29,7 +29,7 @@ export function ProductShowcase() {
               <div className="flex flex-wrap items-center gap-3">
                 <span className="font-mono text-xs text-[var(--foreground)]">/app/explore</span>
                 <span className="rounded border border-[var(--border)] px-2 py-0.5 font-mono text-[10px] text-[var(--muted-foreground)]">
-                  BROWSER-LOCAL SESSION
+                  CURRENT BROWSER SESSION
                 </span>
               </div>
               <ButtonLink href="/app" variant="primary" size="sm">

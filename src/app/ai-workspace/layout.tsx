@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 export const metadata: Metadata = {
   title: "AI Workspace",
   description:
-    "Ask natural-language questions about the dataset in your browser. Metricight pairs every AI explanation with deterministic, inspectable calculations.",
+    "Ask questions in plain language about the dataset in your browser. Every AI explanation is shown with the calculations it is based on.",
 };
 
 /**

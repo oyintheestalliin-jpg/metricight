@@ -23,7 +23,7 @@ export default function DataQualityPage() {
     return (
       <WorkspaceShell
         title="Data Quality Review"
-        description="Inspect missingness, duplicate rows, type inference, distinct counts, and validity warnings."
+        description="Check for missing values, duplicate rows, column types, unique values and warnings."
       >
         <WorkspaceEmptyState />
       </WorkspaceShell>
@@ -33,7 +33,7 @@ export default function DataQualityPage() {
   return (
     <WorkspaceShell
       title="Data Quality Review"
-      description="Column-level completeness, duplicates, distinct cardinalities, and potential type mismatches."
+      description="Missing values, duplicates, the number of unique values and possible type mismatches in each column."
     >
       <div className="space-y-6">
         {/* Top Quality KPIs */}
@@ -130,7 +130,7 @@ export default function DataQualityPage() {
         {/* Per-column profiling table */}
         <Card className="p-5">
           <h2 className="mb-4 text-sm font-semibold text-[var(--foreground)]">
-            Column-level Quality Profile
+            Column-by-column Quality Check
           </h2>
           <div className="overflow-x-auto rounded-lg border border-[var(--border)]">
             <table className="w-full text-left text-xs">

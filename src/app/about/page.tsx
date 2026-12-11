@@ -6,7 +6,7 @@ import { Container } from "@/components/ui/Container";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "About Metricight's browser-first analytical design, limitations, and access model.",
+  description: "About Metricight: what it is for, how it handles your data, and what it can and cannot do.",
 };
 
 export default function AboutPage() {
@@ -15,46 +15,47 @@ export default function AboutPage() {
       <Container size="narrow">
         <Badge variant="accent">ABOUT METRICIGHT</Badge>
         <h1 className="mt-5 text-4xl font-semibold leading-[1.1] tracking-tight text-[var(--foreground)] sm:text-5xl sm:leading-[1.08]">
-          Built around transparent math and honest boundaries.
+          Built to make data easier for everyone to understand.
         </h1>
         <p className="mt-5 text-base leading-relaxed text-[var(--muted-foreground)] sm:text-lg">
-          Metricight was designed to solve a practical gap: everyday tabular datasets deserve fast,
-          trustworthy statistical inspection without forcing visitors into a heavyweight tool or
-          sending entire files to third-party servers by default.
+          Metricight is an accessible data analysis platform that helps people explore spreadsheet
+          data, understand what the numbers mean and discover useful insights, without needing
+          advanced technical or analytical skills.
         </p>
 
         <div className="mt-10 space-y-5">
           <Card className="p-6">
             <h2 className="text-lg font-semibold text-[var(--foreground)]">
-              Why browser-local basic analysis comes first
+              Why everyday analysis runs in your browser
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-[var(--muted-foreground)]">
-              Every core analytical function—file validation, sheet selection, quality profiling,
-              descriptive statistics, category breakdowns, distributions, time trends, correlations,
-              groupings, and CSV exports—runs directly in your browser on your active dataset.
+              Everything in the basic workspace, including file checks, sheet selection, data
+              checks, summary statistics, category breakdowns, distributions, trends, correlations,
+              groupings and CSV exports, runs directly in your browser on your current dataset.
             </p>
           </Card>
 
           <Card className="p-6">
             <h2 className="text-lg font-semibold text-[var(--foreground)]">
-              Open AI analysis with explicit boundaries
+              AI analysis, with clear boundaries
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-[var(--muted-foreground)]">
-              AI-assisted questioning sends minimised columns and derived slices to a server-side
-              model provider, so requests are rate-limited per visitor and across the
-              deployment. Before any request is sent, the workspace discloses what leaves your
-              browser and asks you to choose which columns to share.
+              When you ask the AI a question, the columns you choose and a limited number of rows
+              are sent to a server-side AI provider, so requests are limited per visitor and across
+              the site. Before anything is sent, the workspace tells you what leaves your browser
+              and asks you to choose which columns to share.
             </p>
           </Card>
 
           <Card className="p-6">
             <h2 className="text-lg font-semibold text-[var(--foreground)]">
-              Transparent analytical limitations
+              What to keep in mind
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-[var(--muted-foreground)]">
-              Guest browser sessions are temporary and are not stored on Metricight servers. Mixed-type
-              columns, missing values, and non-linear relationships are surfaced explicitly rather
-              than silently coerced, and correlation tables always carry a causation warning.
+              Browser sessions are temporary and are not stored on Metricight servers. Mixed-type
+              columns and missing values are flagged rather than silently changed, and correlation
+              tables always carry a reminder that correlation is not causation. AI explanations can
+              make mistakes, so check important results.
             </p>
           </Card>
         </div>

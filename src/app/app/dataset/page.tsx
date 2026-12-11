@@ -42,7 +42,7 @@ export default function DatasetPrepPage() {
     return (
       <WorkspaceShell
         title="Dataset & Preparation"
-        description="Rename or exclude columns, cast types, filter rows, and handle missing values in a reversible derived view."
+        description="Rename or exclude columns, change column types, filter rows and handle missing values on a working copy you can reset."
       >
         <WorkspaceEmptyState />
       </WorkspaceShell>
@@ -61,7 +61,7 @@ export default function DatasetPrepPage() {
   return (
     <WorkspaceShell
       title="Dataset & Preparation"
-      description="All preparation rules operate on a derived working view—your original imported dataset remains untouched."
+      description="All changes apply to a working copy of your data, and your original upload stays untouched."
     >
       <div className="space-y-6">
         {/* Column Preparation Controls */}
@@ -69,10 +69,10 @@ export default function DatasetPrepPage() {
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[var(--border)] pb-4">
             <div>
               <h2 className="text-sm font-semibold text-[var(--foreground)]">
-                Column schema, naming, type overrides &amp; missing-value rules
+                Columns, names, types &amp; missing-value rules
               </h2>
               <p className="mt-0.5 text-xs text-[var(--muted-foreground)]">
-                Exclude noisy fields, rename headers, cast inferred types, or configure how missing values are handled.
+                Leave out fields you do not need, rename headers, change column types, or choose how missing values are handled.
               </p>
             </div>
             {workingView.hasTransformations ? (

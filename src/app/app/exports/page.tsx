@@ -44,7 +44,7 @@ export default function ExportsPage() {
     return (
       <WorkspaceShell
         title="Exports"
-        description="Download your prepared working dataset or computed statistical summaries as CSV or Markdown report."
+        description="Download your prepared data or your calculated summaries as CSV files, or a summary report in Markdown."
       >
         <WorkspaceEmptyState />
       </WorkspaceShell>
@@ -142,7 +142,7 @@ export default function ExportsPage() {
   return (
     <WorkspaceShell
       title="Exports"
-      description="Download real results from your active working view. CSV exports apply spreadsheet formula-injection neutralization."
+      description="Download real results from your current working copy. CSV exports are protected against harmful spreadsheet formulas."
     >
       <div className="grid gap-5 md:grid-cols-3">
         <Card className="p-6 flex flex-col justify-between">
@@ -168,7 +168,7 @@ export default function ExportsPage() {
         <Card className="p-6 flex flex-col justify-between">
           <div>
             <div className="font-mono text-[11px] uppercase text-[var(--accent)]">
-              COMPUTED METRICS
+              CALCULATED FIGURES
             </div>
             <h2 className="mt-2 text-lg font-semibold text-[var(--foreground)]">
               Descriptive Statistics CSV

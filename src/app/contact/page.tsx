@@ -23,15 +23,15 @@ export default function ContactPage() {
             </h1>
             <p className="text-base leading-relaxed text-[var(--muted-foreground)]">
               Start with the AI workspace to ask questions about a loaded dataset, or use the basic
-              workspace for profiling, statistics, and charts. Review the platform pages to
-              understand exactly how calculations and data handling work.
+              workspace to check your data, run calculations and create charts. Read the platform
+              pages to see how calculations and data handling work.
             </p>
             <div className="flex flex-wrap gap-3">
               <ButtonLink href="/ai-workspace" variant="primary" size="lg">
                 Open AI workspace <ArrowRight className="h-4 w-4" />
               </ButtonLink>
               <ButtonLink href="/app" variant="outline" size="lg">
-                Open basic workspace
+                Open the workspace
               </ButtonLink>
             </div>
           </div>
@@ -44,7 +44,7 @@ export default function ContactPage() {
               <ul className="space-y-3 text-sm leading-relaxed text-[var(--muted-foreground)]">
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[var(--primary)]" />
-                  <span>Start in the basic workspace and load the CSV or XLSX file you want to inspect.</span>
+                  <span>Start in the workspace and load the CSV or XLSX file you want to explore.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[var(--primary)]" />

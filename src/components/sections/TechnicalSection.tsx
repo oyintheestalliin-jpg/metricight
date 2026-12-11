@@ -41,7 +41,7 @@ export function TechnicalSection() {
                   {siteConfig.technical.codeLabel}
                 </div>
                 <span className="font-mono text-[10px] text-[var(--accent)]">
-                  SERVER-SIDE TOOL WORKFLOW
+                  HOW AI ANSWERS ARE BUILT
                 </span>
               </div>
               <pre className="overflow-x-auto p-5 font-mono text-xs leading-relaxed text-[var(--foreground)]">

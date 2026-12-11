@@ -10,52 +10,52 @@ import { CTA } from "@/components/sections/CTA";
 export const metadata: Metadata = {
   title: "Platform",
   description:
-    "Explore Metricight's browser-first CSV and XLSX intake, data quality profiling, deterministic statistics, interactive visualisations, and exports.",
+    "Explore how Metricight helps you upload CSV and XLSX files, check your data, run accurate calculations, create charts and export your results.",
 };
 
 const PLATFORM_PILLARS = [
   {
-    code: "01 / INTAKE",
-    title: "Validated CSV & multi-sheet XLSX import",
+    code: "01 / UPLOAD",
+    title: "Upload CSV and multi-sheet XLSX files",
     description:
-      `Accepts .csv and .xlsx files up to ${LIMITS.upload.maxFileSizeLabel} and ${LIMITS.upload.maxRows.toLocaleString()} rows. Automatically detects header rows (with manual override), deduplicates repeated column names, skips blank rows, and disables macro/formula execution.`,
+      `Accepts .csv and .xlsx files up to ${LIMITS.upload.maxFileSizeLabel} and ${LIMITS.upload.maxRows.toLocaleString()} rows. Metricight detects the header row for you (and you can change it), makes repeated column names unique, skips blank rows and never runs macros or formulas.`,
     bullets: [
       "Worksheet switcher for multi-sheet Excel workbooks",
-      "Header row preview and manual row index selector",
-      "Actionable diagnostics for empty or malformed files",
+      "Header row preview, with an option to choose a different row",
+      "Clear messages when a file is empty or cannot be read",
     ],
   },
   {
     code: "02 / PREPARATION",
-    title: "Non-destructive derived working views",
+    title: "Edit your data without losing the original",
     description:
-      "Your original uploaded table remains untouched in memory. Rename columns, exclude irrelevant fields, cast inferred types, filter rows by text/numeric/date criteria, handle missing values, and reset anytime.",
+      "Your original upload stays untouched. Rename columns, leave out fields you do not need, change column types, filter rows by text, number or date, handle missing values, and reset at any time.",
     bullets: [
-      "Type inference for number, date/time, boolean, categorical, and text",
-      "Missing-value strategies: keep, drop rows, fill 0/mean/median/label",
-      "Clear explanation banner whenever rules alter active calculations",
+      "Column types detected automatically: number, date or time, yes/no, category and text",
+      "Options for missing values: keep, drop rows, or fill with 0, the average, the median or a label",
+      "A clear note whenever your changes affect a calculation",
     ],
   },
   {
-    code: "03 / COMPUTATION",
-    title: "Deterministic statistics & groupings",
+    code: "03 / CALCULATIONS",
+    title: "Accurate calculations and groupings",
     description:
-      "Every summary is calculated directly from your active working view—never placeholder values.",
+      "Every summary is calculated directly from your current working copy of the data, never from placeholder values.",
     bullets: [
-      "Count, missing count, sum, mean, median, min, max, range, Q1/Q3, sample std dev",
+      "Count, missing count, sum, average (mean), median, minimum, maximum, range, quartiles and standard deviation",
       "Category frequencies, proportions, and top/bottom breakdowns",
-      "Multi-column Group & Aggregate with sum, mean, median, min, max, count",
+      "Group by one or two columns and calculate sum, average, median, minimum, maximum or count",
     ],
   },
   {
     code: "04 / VISUALISATION & EXPORT",
-    title: "Accessible charts with inspectable records",
+    title: "Charts you can check against the records",
     description:
-      "Build bar comparisons, histograms, time-series line charts, and pairwise correlation heatmaps—each paired with an inspectable underlying table and safe CSV export.",
+      "Create bar comparisons, histograms, line charts over time and correlation heatmaps. Each one comes with a table of the underlying records and a safe CSV export.",
     bullets: [
-      "Keyboard-accessible bars, line points, and table toggle",
-      "Correlation heatmap with pair sample counts and causation caveat",
-      "RFC-4180 CSV export with formula-injection neutralization",
+      "Charts you can use with a keyboard, plus a table view",
+      "Correlation heatmap that shows how many pairs each result is based on, with a reminder that correlation is not causation",
+      "CSV export that protects against harmful spreadsheet formulas",
     ],
   },
 ];
@@ -65,20 +65,21 @@ export default function PlatformPage() {
     <>
       <section className="py-20 sm:py-28">
         <Container>
-          <Badge variant="accent">PLATFORM ARCHITECTURE</Badge>
+          <Badge variant="accent">PLATFORM OVERVIEW</Badge>
           <h1 className="mt-5 max-w-3xl text-4xl font-semibold leading-[1.1] tracking-tight text-[var(--foreground)] sm:text-5xl sm:leading-[1.08]">
-            Every core analytical capability in one workspace.
+            Everything you need to explore your data, in one workspace.
           </h1>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-[var(--muted-foreground)] sm:text-lg">
-            Metricight runs deterministic parsing, quality review, statistics, and charting directly
-            in your browser session, keeping ordinary analysis fast and private.
+            Metricight reads your file, checks your data, runs calculations and creates charts
+            directly in your browser session, so everyday analysis is fast and your file is not sent
+            to our servers.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <ButtonLink href="/app" variant="primary" size="lg">
               Open workspace <ArrowRight className="h-4 w-4" />
             </ButtonLink>
             <ButtonLink href="/ai-analysis" variant="outline" size="lg">
-              Learn about AI access
+              Learn about AI analysis
             </ButtonLink>
           </div>
 

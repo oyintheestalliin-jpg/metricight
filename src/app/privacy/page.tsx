@@ -43,7 +43,7 @@ export default function PrivacyPage() {
               When you submit a question in{" "}
               <span className="font-mono">/ai-workspace</span>, only the selected columns, dataset
               schema metadata, and a bounded slice of rows (at most 120 rows / 256 KB) are sent over
-              HTTPS to Metricight&apos;s server endpoint, which executes deterministic calculations and
+              HTTPS to Metricight&apos;s server endpoint, which runs the calculations and
               sends the prompt + computed evidence to the configured Google Gemini API server-side.
               Metricight logs request telemetry (timestamp, a hashed visitor identifier, column/row
               count, latency, and status) without storing raw dataset rows or prompt contents in the

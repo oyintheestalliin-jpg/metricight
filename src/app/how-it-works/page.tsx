@@ -8,39 +8,39 @@ import { CTA } from "@/components/sections/CTA";
 export const metadata: Metadata = {
   title: "How It Works",
   description:
-    "Step-by-step look at how Metricight parses spreadsheets safely, builds derived working views, and grounds AI queries.",
+    "A step-by-step look at how Metricight takes you from an uploaded spreadsheet to calculations, charts and AI-powered insights.",
 };
 
 const STEPS = [
   {
     step: "STEP 01",
-    title: "Upload & untrusted preview",
+    title: "Upload and preview your file",
     detail:
-      "Select a CSV or XLSX file. Metricight validates extension, size, and encoding in your browser—never executing workbook macros. If your workbook has multiple sheets or leading title rows, pick the worksheet and header row before loading.",
+      "Select a CSV or XLSX file. Metricight checks the file type, size and encoding in your browser and never runs workbook macros. If your workbook has several sheets or title rows at the top, pick the worksheet and header row before loading.",
   },
   {
     step: "STEP 02",
-    title: "Automatic profiling & quality check",
+    title: "Check your data",
     detail:
-      "Columns are inferred as number, date/time, boolean, categorical, or text. Missing counts, missing percentages, distinct counts, duplicate rows, and mixed-type warnings are surfaced immediately.",
+      "Each column is detected as a number, date or time, yes/no, category or text. Missing values, the number of unique values, duplicate rows and mixed-type warnings are shown straight away.",
   },
   {
     step: "STEP 03",
-    title: "Non-destructive derived working view",
+    title: "Edit or prepare your data",
     detail:
-      "Rename or exclude columns, override inferred types, filter rows, handle missing values, and sort. Every change runs on a derived view while keeping your original imported data intact and one click from reset.",
+      "Rename or exclude columns, change column types, filter rows, handle missing values and sort. Every change applies to a working copy of your data, so your original stays intact and is one click from a reset.",
   },
   {
     step: "STEP 04",
     title: "Explore, chart & export",
     detail:
-      "Run descriptive statistics, histograms, time trends, category breakdowns, correlations, and multi-column aggregations. Inspect underlying tables and export clean CSVs safely.",
+      "Calculate summary statistics and build histograms, trends over time, category breakdowns, correlations and grouped comparisons. Look at the tables behind each result and export clean CSV files safely.",
   },
   {
     step: "STEP 05",
-    title: "AI synthesis",
+    title: "Ask questions with AI",
     detail:
-      "Open /ai-workspace, choose the columns to share, and ask questions answered through deterministic server-side tool execution. Per-visitor and shared daily limits keep requests fair.",
+      "Open the AI workspace, choose the columns to share and ask questions in plain language. The calculations are run first, and the AI explains the results. Daily limits per visitor and across the site keep requests fair.",
   },
 ];
 
@@ -51,10 +51,10 @@ export default function HowItWorksPage() {
         <Container size="narrow">
           <Badge variant="accent">HOW IT WORKS</Badge>
           <h1 className="mt-5 text-4xl font-semibold leading-[1.1] tracking-tight text-[var(--foreground)] sm:text-5xl sm:leading-[1.08]">
-            From raw spreadsheet to verified insight in five transparent stages.
+            From spreadsheet to insight in five clear steps.
           </h1>
           <p className="mt-5 text-base leading-relaxed text-[var(--muted-foreground)] sm:text-lg">
-            No hidden server persistence for guest uploads, and no ungrounded guesses when AI is enabled.
+            Basic analysis never sends your file to our servers, and AI answers are based on calculations from your data.
           </p>
 
           <div className="mt-12 space-y-4">
@@ -71,7 +71,7 @@ export default function HowItWorksPage() {
 
           <div className="mt-10 flex flex-wrap gap-3">
             <ButtonLink href="/app" variant="primary" size="lg">
-              Start basic analysis
+              Start analysing
             </ButtonLink>
             <ButtonLink href="/ai-workspace" variant="outline" size="lg">
               Open AI workspace

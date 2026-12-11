@@ -373,21 +373,21 @@ export default function AiWorkspacePage() {
                 AI WORKSPACE
               </Badge>
               <span className="font-mono text-xs text-[var(--muted-foreground)]">
-                Grounded in computed results
+                Based on calculated results
               </span>
             </div>
             <h1 className="mt-2 text-2xl font-semibold tracking-tight text-[var(--foreground)] sm:text-3xl">
-              Grounded AI Dataset Exploration
+              Ask questions about your data
             </h1>
             <p className="mt-1 text-sm text-[var(--muted-foreground)]">
-              Ask questions about the dataset loaded in your browser workspace. Every observation is
-              backed by deterministic calculations.
+              Ask questions about the dataset loaded in your browser workspace. Every answer is
+              shown with the calculations it is based on.
             </p>
           </div>
 
           <div className="flex items-center gap-2">
             <ButtonLink href="/app/explore" variant="outline" size="sm">
-              Back to basic workspace
+              Back to the workspace
             </ButtonLink>
           </div>
         </div>
@@ -398,12 +398,12 @@ export default function AiWorkspacePage() {
               No dataset loaded in your session
             </h2>
             <p className="mx-auto mt-2 max-w-md text-sm text-[var(--muted-foreground)]">
-              Load a CSV or XLSX file in the basic workspace first, or load the sample operations
-              CSV to test grounded AI analysis.
+              Load a CSV or XLSX file in the workspace first, or load the sample operations CSV to
+              try AI analysis.
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
               <ButtonLink href="/app" variant="primary" size="md">
-                Upload dataset in /app
+                Upload a dataset
               </ButtonLink>
               <Button variant="outline" size="md" onClick={loadSampleDataset}>
                 Load sample CSV
@@ -557,18 +557,18 @@ export default function AiWorkspacePage() {
                     <span className="font-mono text-[11px] text-[var(--muted-foreground)]">
                       {entries.length > 0
                         ? `Session context active (${entries.length} turn(s))`
-                        : "Tool-grounded execution via Gemini"}
+                        : "Answers based on your calculated data"}
                     </span>
                     <Button type="submit" variant="primary" size="md" disabled={asking}>
                       {asking ? (
                         <>
                           <Loader2 className="h-4 w-4 animate-spin" />
-                          Computing &amp; interpreting...
+                          Calculating &amp; explaining...
                         </>
                       ) : (
                         <>
                           <Send className="h-4 w-4" />
-                          Run grounded query
+                          Ask AI
                         </>
                       )}
                     </Button>
@@ -579,8 +579,8 @@ export default function AiWorkspacePage() {
               {/* Conversation & Evidence Feed */}
               {entries.length === 0 ? (
                 <Card className="p-8 text-center text-xs text-[var(--muted-foreground)]">
-                  Submit a question above to run deterministic calculations and receive a grounded
-                  AI explanation with inspectable supporting tables and charts.
+                  Submit a question above. Metricight runs the calculations first, then gives you an
+                  AI explanation with the supporting tables and charts shown next to it.
                 </Card>
               ) : (
                 <div className="space-y-6">
@@ -600,7 +600,7 @@ export default function AiWorkspacePage() {
                         <div className="rounded-lg border border-[var(--primary)]/25 bg-[var(--accent-muted)] p-4">
                           <div className="flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-wider text-[var(--accent)]">
                             <Sparkles className="h-3.5 w-3.5" />
-                            AI INTERPRETATION (GROUNDED IN COMPUTED EVIDENCE)
+                            AI EXPLANATION (BASED ON YOUR CALCULATED RESULTS)
                           </div>
                           <p className="mt-2 whitespace-pre-wrap text-sm leading-relaxed text-[var(--foreground)]">
                             {entry.response.interpretation}
@@ -611,7 +611,7 @@ export default function AiWorkspacePage() {
                         <div className="grid gap-3 text-xs sm:grid-cols-2">
                           <div className="rounded-lg border border-[var(--border)] bg-[var(--background)] p-3">
                             <div className="font-mono text-[10px] uppercase text-[var(--muted-foreground)]">
-                              COLUMNS &amp; TOOLS USED
+                              COLUMNS &amp; CALCULATIONS USED
                             </div>
                             <div className="mt-1.5 flex flex-wrap gap-1.5">
                               {entry.response.columnsUsed.map((col) => (
@@ -642,7 +642,7 @@ export default function AiWorkspacePage() {
                                 ))
                               ) : (
                                 <li className="text-[var(--muted-foreground)]">
-                                  Inspect the supporting evidence tables below.
+                                  See the supporting tables below.
                                 </li>
                               )}
                             </ul>
@@ -654,7 +654,7 @@ export default function AiWorkspacePage() {
                           <div className="rounded-lg border border-amber-500/30 bg-amber-500/10 px-3.5 py-2.5 text-xs text-amber-200">
                             <div className="flex items-center gap-1.5 font-medium">
                               <AlertTriangle className="h-3.5 w-3.5" />
-                              Analytical Limitations &amp; Scope
+                              Limitations to keep in mind
                             </div>
                             <ul className="mt-1 space-y-0.5 text-[11px]">
                               {entry.response.limitations.map((lim) => (
@@ -671,7 +671,7 @@ export default function AiWorkspacePage() {
                         {/* Section 2: Computed Evidence */}
                         <div className="space-y-3 pt-2 border-t border-[var(--border)]">
                           <div className="font-mono text-[11px] uppercase tracking-wider text-[var(--foreground)]">
-                            COMPUTED EVIDENCE (DETERMINISTIC ENGINE FACTS)
+                            CALCULATED RESULTS (FROM YOUR DATA)
                           </div>
                           {entry.response.evidence.map((block) => (
                             <EvidenceRenderer key={block.id} block={block} />

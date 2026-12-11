@@ -91,7 +91,7 @@ export default function VisualisationsPage() {
     return (
       <WorkspaceShell
         title="Visualisations"
-        description="Create comparison bars, time-series trends, distribution histograms, and correlation heatmaps with inspectable tables."
+        description="Create comparison bars, trends over time, histograms and correlation heatmaps, each with a table of the records behind it."
       >
         <WorkspaceEmptyState />
       </WorkspaceShell>
@@ -101,7 +101,7 @@ export default function VisualisationsPage() {
   return (
     <WorkspaceShell
       title="Visualisations"
-      description="Interactive charts generated from your working dataset, paired with underlying record tables."
+      description="Interactive charts built from your working copy of the data, each with a table of the underlying records."
     >
       <div className="grid gap-6 lg:grid-cols-12">
         <div className="space-y-5 lg:col-span-9">
@@ -122,7 +122,7 @@ export default function VisualisationsPage() {
                   className="h-9 text-xs"
                 >
                   <option value="comparison">Comparison Bar Chart</option>
-                  <option value="trend">Time-Series Trend Line</option>
+                  <option value="trend">Trend Over Time (Line)</option>
                   <option value="histogram">Numeric Distribution</option>
                   <option value="correlation">Correlation Heatmap</option>
                 </Select>

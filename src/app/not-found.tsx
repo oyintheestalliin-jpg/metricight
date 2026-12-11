@@ -21,11 +21,11 @@ export default function NotFound() {
             Error 404 · Page not found
           </div>
           <h1 className="mt-2 text-2xl font-semibold tracking-tight text-[var(--foreground)] sm:text-3xl">
-            This analysis page does not exist.
+            That page could not be found.
           </h1>
           <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-[var(--muted-foreground)]">
-            The link may be outdated or mistyped. Your browser-local dataset is unaffected—return
-            to the workspace to continue where you left off.
+            The link may be outdated or mistyped. Any data open in your browser session is
+            unaffected, so you can return to the workspace and carry on where you left off.
           </p>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
             <ButtonLink href="/app" variant="primary" size="md">

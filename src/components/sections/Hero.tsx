@@ -54,11 +54,11 @@ export function Hero() {
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <CheckCircle2 className="h-3.5 w-3.5 text-[var(--primary)]" />
-                  Deterministic calculations
+                  Accurate calculations
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <Sparkles className="h-3.5 w-3.5 text-[var(--primary)]" />
-                  AI answers with evidence
+                  AI insights based on your data
                 </span>
               </div>
             </FadeIn>
@@ -80,13 +80,13 @@ export function Hero() {
                     </span>
                   </div>
                   <span className="shrink-0 font-mono text-[10px] uppercase tracking-wider text-[var(--muted-foreground)]">
-                    Browser-local
+                    In your browser
                   </span>
                 </div>
 
                 <Image
                   src="/hero-app.webp"
-                  alt="Metricight workspace showing a grouped bar chart of mean net revenue by region, computed from the bundled sample orders dataset."
+                  alt="Metricight workspace showing a grouped bar chart of average net revenue by region, computed from the bundled sample orders dataset."
                   width={1600}
                   height={1012}
                   priority
@@ -101,8 +101,8 @@ export function Hero() {
               </div>
 
               <figcaption className="mt-3 text-xs text-[var(--muted-foreground)]">
-                Actual output from the bundled sample dataset. Hover or focus any bar in the
-                workspace to inspect the underlying records.
+                Real output from the sample dataset. Hover over or select any bar in the workspace
+                to see the records behind it.
               </figcaption>
             </figure>
           </SlideUp>
