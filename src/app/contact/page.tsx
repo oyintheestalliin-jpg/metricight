@@ -8,7 +8,7 @@ import { Container } from "@/components/ui/Container";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Start with the Metricight AI workspace or basic analysis.",
+    "Contact the Metricight team at reach@metricight.com for questions and support.",
 };
 
 export default function ContactPage() {
@@ -19,21 +19,22 @@ export default function ContactPage() {
           <div className="lg:col-span-6 space-y-6">
             <Badge variant="accent">GET STARTED</Badge>
             <h1 className="text-4xl font-semibold tracking-tight text-[var(--foreground)]">
-              Questions about Metricight?
+              Talk to the Metricight team.
             </h1>
             <p className="text-base leading-relaxed text-[var(--muted-foreground)]">
-              Start with the AI workspace to ask questions about a loaded dataset, or use the basic
-              workspace to check your data, run calculations and create charts. Read the platform
-              pages to see how calculations and data handling work.
+              Have a question, need help or want to discuss Metricight? Send our team an email and we will be glad to hear from you.
             </p>
             <div className="flex flex-wrap gap-3">
-              <ButtonLink href="/ai-workspace" variant="primary" size="lg">
-                Open AI workspace <ArrowRight className="h-4 w-4" />
+              <ButtonLink href="mailto:reach@metricight.com" variant="primary" size="lg">
+                Email the team <ArrowRight className="h-4 w-4" />
               </ButtonLink>
-              <ButtonLink href="/app" variant="outline" size="lg">
-                Open the workspace
+              <ButtonLink href="/ai-workspace" variant="outline" size="lg">
+                Open AI workspace
               </ButtonLink>
             </div>
+            <p className="text-sm text-[var(--muted-foreground)]">
+              Or email us directly at <a className="font-medium text-[var(--foreground)] underline underline-offset-4" href="mailto:reach@metricight.com">reach@metricight.com</a>.
+            </p>
           </div>
 
           <div className="lg:col-span-6">
