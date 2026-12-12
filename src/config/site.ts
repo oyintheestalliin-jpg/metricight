@@ -23,7 +23,7 @@ export const siteConfig = {
     tagline: "Understand your data. Make more informed decisions.",
     description:
       "Metricight helps students, researchers, professionals and businesses explore spreadsheet data, run calculations, create charts and understand results with optional AI-powered explanations.",
-    email: "team@metricight.local",
+    email: "reach@metricight.com",
   },
   metadata: {
     titleTemplate: "%s — Metricight",
@@ -314,7 +314,7 @@ const response = await aiProvider.interpret({
         heading: "Company & Trust",
         links: [
           { label: "About Metricight", href: "/about" },
-          { label: "Contact Team", href: "/contact" },
+          { label: "Contact Team", href: "mailto:reach@metricight.com" },
           { label: "Data & Privacy", href: "/privacy" },
           { label: "Team Admin", href: "/admin/sign-in" },
         ],
